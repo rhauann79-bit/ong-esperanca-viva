@@ -1,0 +1,236 @@
+2. index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ONG Esperança Viva</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>ONG Esperança Viva</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="cadastro.html">Cadastro</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <img src="assets/images/capa.jpg" alt="Capa ONG">
+    </section>
+
+    <section class="sobre">
+      <h2>Quem Somos</h2>
+      <p>Somos uma ONG dedicada a transformar vidas através da solidariedade, educação e cidadania.</p>
+      <img src="assets/images/logo.png" alt="Logo da ONG" class="logo">
+    </section>
+
+    <section class="contato">
+      <h2>Contato</h2>
+      <p>Email: contato@esperancaviva.org.br</p>
+      <p>Telefone: (11) 99999-9999</p>
+    </section>
+  </main>
+
+  <a href="https://wa.me/5511972778940" class="whatsapp" target="_blank">💬</a>
+
+  <footer>
+    <p>©️ 2025 ONG Esperança Viva</p>
+  </footer>
+</body>
+</html>
+
+3. projetos.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos - ONG Esperança Viva</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Projetos Sociais</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="cadastro.html">Cadastro</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Voluntariado</h2>
+      <p>Participe de nossas ações e faça a diferença na comunidade!</p>
+      <img src="assets/images/voluntariado.jpg" alt="Voluntariado">
+    </section>
+
+    <section>
+      <h2>Como Doar</h2>
+      <p>Você pode contribuir com doações financeiras ou materiais.</p>
+      <p><strong>Chave PIX:</strong> doacoes@esperancaviva.org.br</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>©️ 2025 ONG Esperança Viva</p>
+  </footer>
+</body>
+</html>
+
+4. cadastro.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - ONG Esperança Viva</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Cadastro de Voluntário</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="cadastro.html">Cadastro</a>
+    </nav>
+  </header>
+
+  <main>
+    <form id="formCadastro">
+      <fieldset>
+        <legend>Informações Pessoais</legend>
+        <label>Nome Completo: <input type="text" name="nome" required></label>
+        <label>E-mail: <input type="email" name="email" required></label>
+        <label>CPF: <input type="text" name="cpf" id="cpf" required></label>
+        <label>Telefone: <input type="tel" name="telefone" id="telefone" required></label>
+        <label>Data de Nascimento: <input type="date" name="nascimento" required></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Endereço</legend>
+        <label>Endereço: <input type="text" name="endereco" required></label>
+        <label>CEP: <input type="text" name="cep" id="cep" required></label>
+        <label>Cidade: <input type="text" name="cidade" required></label>
+        <label>Estado: <input type="text" name="estado" required></label>
+      </fieldset>
+
+      <button type="button" class="btn">Enviar Cadastro</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>©️ 2025 ONG Esperança Viva</p>
+  </footer>
+</body>
+</html>
+
+5. assets/css/style.css
+body {
+  font-family: "Arial", sans-serif;
+  margin: 0;
+  background: #f5f9ff;
+  color: #222;
+}
+
+header, footer {
+  background: #0056b3;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+fieldset {
+  border: 2px solid #0056b3;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input, button {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+button.btn {
+  background: #0056b3;
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button.btn:hover {
+  background: #004090;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  font-size: 25px;
+  text-align: center;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  line-height: 55px;
+  text-decoration: none;
+}
+
+6. assets/js/script.js
+document.addEventListener("DOMContentLoaded", () => {
+  const cpf = document.getElementById("cpf");
+  const telefone = document.getElementById("telefone");
+  const cep = document.getElementById("cep");
+  const btn = document.querySelector(".btn");
+
+  function aplicarMascara(campo, mascara) {
+    campo.addEventListener("input", () => {
+      let valor = campo.value.replace(/\D/g, "");
+      campo.value = mascara(valor);
+    });
+  }
+
+  aplicarMascara(cpf, v => v.replace(/(\d{3})(\d{3})(\d{3})(\d{2})/, "$1.$2.$3-$4").slice(0, 14));
+  aplicarMascara(telefone, v => v.replace(/(\d{2})(\d{5})(\d{4})/, "($1) $2-$3").slice(0, 15));
+  aplicarMascara(cep, v => v.replace(/(\d{5})(\d{3})/, "$1-$2").slice(0, 9));
+
+  btn.addEventListener("click", () => {
+    alert("Cadastro enviado com sucesso!");
+  });
+});
